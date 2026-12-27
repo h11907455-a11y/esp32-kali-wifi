@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ESP32 Kali Linux Private WiFi Flasher</title>
+<script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module"></script>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);font-family:system-ui,sans-serif;color:#fff;padding:20px;box-sizing:border-box}
+.card{background:rgba(255,255,255,.06);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:36px 30px;max-width:520px;width:100%;text-align:center}
+h1{background:linear-gradient(90deg,#00e5ff,#6c5ce7);-webkit-background-clip:text;background-clip:text;color:transparent;margin:0 0 8px;font-size:28px}
+.sub{color:#cfd2ff;margin:0 0 24px}
+esp-web-install-button{--esp-tools-button-color:#fff;--esp-tools-button-background-color:#6c5ce7}
+.note{color:#ffd166;font-size:14px;margin:20px 0 0}
+.steps{text-align:left;color:#e6e8ff;line-height:1.7;margin:22px 0 0;padding-left:22px}
+.foot{color:#9aa0c7;font-size:12px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>ESP32 Kali Linux Private WiFi</h1>
+<p class="sub">Flash karo, phir phone se "Kali Linux private wifi" se judo aur setup page par ghar ka Wi-Fi dalo.</p>
+<esp-web-install-button manifest="manifest.json">
+<span slot="unsupported">Ye browser supported nahi hai. Laptop par Chrome ya Edge use karo.</span>
+</esp-web-install-button>
+<p class="note">Flash hote time USB cable mat nikalo.</p>
+<ol class="steps">
+<li>ESP32 ko USB cable se laptop se lagao.</li>
+<li>Install button dabao.</li>
+<li>Apna serial port (COM wala) chuno.</li>
+<li>Flash pura hone tak ruko.</li>
+<li>Board restart hoga, phir phone se Kali Wi-Fi se judkar setup karo.</li>
+</ol>
+<p class="foot">Private build — sirf apne use ke liye.</p>
+</div>
+</body>
+</html>
