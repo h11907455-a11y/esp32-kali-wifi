@@ -80,6 +80,26 @@ ghar ke Wi-Fi ko pehle chun leta hai — ye phone ka apna faisla hai.
 ## File ki pehchan
 
 - `kali-wifi-merged.bin` — 4,194,304 bytes (4 MB merged)
-- MD5: `484ee408df57bd8546c602a8d0706503` (auto-reconnect wali nayi file, 27 Dec 2026)
-- Sketch: `sketch/KaliWifi/KaliWifi.ino` (v4 AP+STA portal par based)
+- Version: **1.1.0** (27 Dec 2026, internet bug fix)
+- MD5: `b82a19f467eea9598a65dc18ff2584a6`
+- Sketch: `sketch/KaliWifi/KaliWifi.ino`
 - Compile verified hai; asli board par test tumhare flash ke baad hoga.
+
+## v1.1.0 me kya theek hua
+
+Pehli file (1.0.0) me board ghar ke Wi-Fi se jud jata tha aur page
+"Internet chalu hai" bolta tha, lekin phone "tap to sign in" par atka
+rehta tha aur internet nahi chalta tha. Wajah: board phone ke
+internet-check wale sawal ko bhi apne page par bhej raha tha, isliye
+phone ko lagta tha internet hai hi nahi.
+
+1.1.0 me:
+- Ghar ka Wi-Fi judte hi board ka sign-in wala jaal poora band ho jata
+  hai, phone ko seedha asli internet milta hai.
+- Phone ko DNS seedha 8.8.8.8 milta hai, board beech me nahi aata.
+- Board pehle ghar ke Wi-Fi se judta hai, phir apna Wi-Fi router wale
+  channel par chalu karta hai (dono ek hi channel par rehne chahiye).
+- Ghar ka Wi-Fi gir jaye to 20 second baad setup page wapas aa jata
+  hai, aur judte hi internet mode khud chalu ho jata hai.
+- Flash ke baad phone me Kali Wi-Fi ko ek baar "Forget" karke phir
+  jodo, taaki purani setting saaf ho jaye.
